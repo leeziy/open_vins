@@ -16,9 +16,9 @@ cam0:
   camera_model: pinhole
   distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
   distortion_model: plumb_bob
-  intrinsics: [426, 425, 426, 230] # fu, fv, cu, cv
+  intrinsics: [386, 386, 321, 231] # fu, fv, cu, cv
   resolution: [640, 480]
-  rostopic: /camera/ir1/image_rect_raw
+  rostopic: /camera/infra1/image_rect_raw
   timeshift_cam_imu: 0.0
 
 cam1:
@@ -36,7 +36,7 @@ cam1:
   camera_model: pinhole
   distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
   distortion_model: plumb_bob
-  intrinsics: [426, 425, 426, 230] # fu, fv, cu, cv
+  intrinsics: [386, 386, 321, 231] # fu, fv, cu, cv
   resolution: [640, 480]
-  rostopic: /camera/ir2/image_rect_raw
+  rostopic: /camera/infra2/image_rect_raw
   timeshift_cam_imu: 0.0
